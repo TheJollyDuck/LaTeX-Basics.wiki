@@ -1,0 +1,1 @@
+Welcome to the LaTeX-Basics wiki! As time goes on, I'll be adding more content to this wiki for those who bring up issues. This wiki is for me to keep notes on some things that I and some of my friends will be using when we type out our LaTeX documents.
